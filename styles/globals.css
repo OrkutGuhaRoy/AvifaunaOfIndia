@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-white text-warmGray font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-greenPrimary;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-greenPrimary text-white px-6 py-3 rounded hover:bg-greenSecondary transition-colors duration-300 font-semibold;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-greenPrimary text-greenPrimary px-6 py-3 rounded hover:bg-greenPrimary hover:text-white transition-all duration-300 font-semibold;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+}

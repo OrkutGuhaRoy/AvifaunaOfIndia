@@ -1,0 +1,123 @@
+[
+  {
+    "id": "northern-goshawk",
+    "name": "Northern Goshawk",
+    "scientificName": "Accipiter gentilis",
+    "shortDescription": "A powerful raptor known for its agility and hunting prowess in forested areas.",
+    "habitat": "Dense forests, woodlands, and mountainous regions across the Northern Hemisphere.",
+    "conservationStatus": "Least Concern",
+    "description": "The Northern Goshawk is a medium-large raptor with distinctive pale eyebrows and barred underparts. These powerful birds of prey are masterful hunters, capable of swift, agile flight through dense forests. Adults have slate-gray upperparts and finely barred gray and white underparts. They feed primarily on medium-sized birds and mammals, using stealth and speed to capture prey.",
+    "modelPath": "/models/Accipiter gentilis.glb",
+    "thumbnail": "/images/northern goshawk.png"
+  },
+  {
+    "id": "brown-noddy",
+    "name": "Brown Noddy",
+    "scientificName": "Anous stolidus",
+    "shortDescription": "A tropical seabird with dark plumage and a distinctive white cap.",
+    "habitat": "Tropical and subtropical oceans, nesting on islands and coastal cliffs.",
+    "conservationStatus": "Least Concern",
+    "description": "The Brown Noddy is a medium-sized tern with chocolate-brown plumage and a contrasting pale gray cap. These graceful seabirds are found throughout tropical oceans worldwide. They are skilled fliers, often seen hovering and diving for small fish and squid. Brown Noddies nest in colonies on remote islands and are known for their elaborate courtship displays.",
+    "modelPath": "/models/Anous stolidus.glb",
+    "thumbnail": "/images/Brown Noddy.png"
+  },
+  {
+    "id": "asian-koel",
+    "name": "Asian Koel (Male)",
+    "scientificName": "Eudynamys scolopaceus",
+    "shortDescription": "A distinctive cuckoo with glossy blue-black plumage and striking red eyes.",
+    "habitat": "Gardens, groves, open woodlands across South and Southeast Asia.",
+    "conservationStatus": "Least Concern",
+    "description": "The male Asian Koel is a striking bird with glossy blue-black plumage and brilliant red eyes. These brood parasites lay their eggs in crow nests, letting the host parents raise their young. Males are known for their loud, repetitive 'koo-ooo' calls, especially during breeding season. They feed primarily on fruits, particularly figs, and play an important role in seed dispersal.",
+    "modelPath": "/models/Asian_Koel_(Eudynamys_scolopaceus)_Male_.glb",
+    "thumbnail": "/images/Asian Koel (Male).png"
+  },
+  {
+    "id": "emerald-dove",
+    "name": "Emerald Dove",
+    "scientificName": "Chalcophaps indica",
+    "shortDescription": "A small, colorful ground-dwelling dove with brilliant emerald-green wings.",
+    "habitat": "Tropical and subtropical forests, rainforests, and dense scrublands.",
+    "conservationStatus": "Least Concern",
+    "description": "The Emerald Dove is a stunning small pigeon with brilliant metallic green wings and back. Males have a white forehead and pink-purple breast, while the crown and nape are grayish. These secretive birds prefer to forage on the forest floor, feeding on fallen seeds and fruits. Their iridescent plumage makes them one of the most beautiful doves in Asia and Australia.",
+    "modelPath": "/models/Chalcophaps indica.glb",
+    "thumbnail": "/images/Emerald Dove.png"
+  },
+  {
+    "id": "ruddy-ground-dove",
+    "name": "Ruddy Ground Dove",
+    "scientificName": "Columbina talpacoti",
+    "shortDescription": "A small terrestrial dove with reddish-brown plumage and black wing spots.",
+    "habitat": "Open woodlands, agricultural areas, and urban gardens in Central and South America.",
+    "conservationStatus": "Least Concern",
+    "description": "The Ruddy Ground Dove is a small, compact dove with rich rufous plumage in males and grayish-brown in females. Both sexes have distinctive black spots on their wings. These adaptable birds are commonly found near human habitation, foraging on the ground for seeds and grains. They have a gentle cooing call and are often seen in pairs or small groups.",
+    "modelPath": "/models/Columbina_talpacoti.glb",
+    "thumbnail": "/images/Ruddy Ground Dove.png"
+  },
+  {
+    "id": "common-hill-myna",
+    "name": "Common Hill Myna",
+    "scientificName": "Gracula religiosa",
+    "shortDescription": "A glossy black bird famous for its exceptional ability to mimic human speech.",
+    "habitat": "Hill forests and wooded areas across South and Southeast Asia.",
+    "conservationStatus": "Least Concern",
+    "description": "The Common Hill Myna is a stocky bird with glossy black plumage, orange bill, and distinctive yellow wattles on the head. They are renowned for their remarkable ability to mimic human speech and other sounds, making them popular as cage birds. In the wild, they feed on fruits, berries, and insects. Their loud, varied calls echo through the forest canopy where they live in small groups.",
+    "modelPath": "/models/Common_Hill_Myna_(Gracula_religiosa).glb",
+    "thumbnail": "/images/Common Hill Myna.png"
+  },
+  {
+    "id": "green-imperial-pigeon",
+    "name": "Green Imperial Pigeon",
+    "scientificName": "Ducula aenea",
+    "shortDescription": "A large arboreal pigeon with metallic green and bronze plumage.",
+    "habitat": "Tropical and subtropical forests, mangroves across South and Southeast Asia.",
+    "conservationStatus": "Least Concern",
+    "description": "The Green Imperial Pigeon is a large, plump pigeon with predominantly greenish plumage that shows bronze and purple iridescence. They have a distinctive gray head and underparts with pinkish undertones. These fruit-eating pigeons play a crucial role in seed dispersal in tropical forests. They are typically found in the canopy and are known for their deep, booming calls.",
+    "modelPath": "/models/Ducula aenea.glb",
+    "thumbnail": "/images/Green Imperial Pigeon.png"
+  },
+  {
+    "id": "flame-throated-bulbul",
+    "name": "Flame-throated Bulbul",
+    "scientificName": "Rubigula gularis",
+    "shortDescription": "A striking songbird with a brilliant orange-red throat and olive-green plumage.",
+    "habitat": "Subtropical and tropical forests in the Western Ghats of India.",
+    "conservationStatus": "Least Concern",
+    "description": "The Flame-throated Bulbul is an endemic bird of the Western Ghats, characterized by its vibrant orange-red throat patch contrasting with olive-green upperparts. These active and vocal birds are often found in small flocks, feeding on fruits, berries, and insects. They prefer the middle and upper canopy of evergreen and semi-evergreen forests. Their melodious calls add to the rich soundscape of montane forests.",
+    "modelPath": "/models/Flame-throated_Bulbul.glb",
+    "thumbnail": "/images/Flame-throated Bulbul.png"
+  },
+  {
+    "id": "black-francolin",
+    "name": "Black Francolin",
+    "scientificName": "Francolinus francolinus",
+    "shortDescription": "A ground-dwelling game bird with striking black and white spotted plumage.",
+    "habitat": "Grasslands, agricultural fields, and scrublands across South Asia.",
+    "conservationStatus": "Least Concern",
+    "description": "The Black Francolin is a partridge with distinctive black plumage heavily spotted with white in males, while females are more cryptically colored brown. Males have a chestnut collar and white cheek patches. These terrestrial birds are most active at dawn and dusk, feeding on seeds, grains, and insects. They are known for their loud, rhythmic calls, especially during breeding season.",
+    "modelPath": "/models/Francolinus_francolinus.glb",
+    "thumbnail": "/images/Black Francolin.png"
+  },
+  {
+    "id": "great-hornbill",
+    "name": "Great Hornbill",
+    "scientificName": "Buceros bicornis",
+    "shortDescription": "A massive bird with an enormous yellow and black casque atop its massive bill.",
+    "habitat": "Evergreen and moist deciduous forests across South and Southeast Asia.",
+    "conservationStatus": "Vulnerable",
+    "description": "The Great Hornbill is one of the largest Asian hornbills, instantly recognizable by its massive bill topped with a bright yellow and black casque. These magnificent birds have black and white plumage with a yellow neck band. They are primarily frugivorous and play a vital role in seed dispersal. Great Hornbills mate for life and exhibit unique nesting behavior where females seal themselves inside tree cavities during incubation.",
+    "modelPath": "/models/Great_hornbill.glb",
+    "thumbnail": "/images/Great Hornbill.png"
+  },
+  {
+    "id": "great-indian-bustard",
+    "name": "Great Indian Bustard",
+    "scientificName": "Ardeotis nigriceps",
+    "shortDescription": "A critically endangered, large terrestrial bird endemic to the Indian subcontinent.",
+    "habitat": "Dry grasslands and semi-arid regions of India and Pakistan.",
+    "conservationStatus": "Critically Endangered",
+    "description": "The Great Indian Bustard is one of the heaviest flying birds, with males weighing up to 15 kg. They have a distinctive black crown, white neck, and brownish body with fine black vermiculations. Once widespread across the Indian subcontinent, their population has drastically declined due to habitat loss and hunting. Conservation efforts are critical to prevent their extinction. Males perform elaborate courtship displays during breeding season.",
+    "modelPath": "/models/Great_Indian_Bustard.glb",
+    "thumbnail": "/images/Great Indian Bustard.png"
+  }
+]
