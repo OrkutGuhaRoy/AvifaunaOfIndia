@@ -14,7 +14,7 @@ export default function Navigation() {
   const navLinks: NavLink[] = [
     { href: '/', label: 'Home' },
     { href: '/about', label: 'About' },
-    { href: '/birds', label: 'Birds' },
+    { href: '/birds', label: 'Explore' },
     { href: '/resources', label: 'Resources' },
     { href: '/contact', label: 'Contact' },
   ];
@@ -22,27 +22,30 @@ export default function Navigation() {
   const isActive = (path: string): boolean => router.pathname === path;
 
   return (
-    <nav className="bg-white shadow-md sticky top-0 z-50">
-      <div className="container-custom">
-        <div className="flex justify-between items-center h-16 md:h-20">
+    <nav className="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-[#E2E8F0]">
+      <div className="container-avian">
+        <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-greenPrimary rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-xl">🦜</span>
+          <Link href="/" className="flex items-center space-x-3 group">
+            <div className="w-12 h-12 bg-gradient-to-br from-[#2F855A] to-[#2C5282] rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-shadow">
+              <span className="text-white text-2xl">🦜</span>
             </div>
-            <span className="text-2xl font-serif font-bold text-greenPrimary">Delhi Greens</span>
+            <div className="flex flex-col">
+              <span className="text-2xl font-serif font-bold text-charcoal">Avian India</span>
+              <span className="text-xs text-muted -mt-1">Digital Bird Museum</span>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden md:flex items-center space-x-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`font-semibold transition-colors duration-300 ${
+                className={`px-4 py-2 rounded-full font-medium transition-all duration-200 ${
                   isActive(link.href)
-                    ? 'text-greenPrimary border-b-2 border-greenPrimary'
-                    : 'text-warmGray hover:text-greenPrimary'
+                    ? 'bg-[#2F855A] text-white'
+                    : 'text-[#4A5568] hover:bg-[#F4F1EA] hover:text-[#2F855A]'
                 }`}
               >
                 {link.label}
@@ -52,7 +55,7 @@ export default function Navigation() {
 
           {/* Mobile Hamburger */}
           <button
-            className="md:hidden p-2 text-greenPrimary"
+            className="md:hidden p-2 text-[#2F855A] hover:bg-[#F4F1EA] rounded-full transition-colors"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle navigation menu"
             aria-expanded={isOpen}
@@ -77,15 +80,15 @@ export default function Navigation() {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden pb-4">
+          <div className="md:hidden pb-4 border-t border-[#E2E8F0] mt-2">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`block py-3 px-4 transition-colors duration-300 ${
+                className={`block py-3 px-4 rounded-lg my-1 transition-all duration-200 ${
                   isActive(link.href)
-                    ? 'bg-greenLight text-greenPrimary font-semibold'
-                    : 'text-warmGray hover:bg-greenLight/30'
+                    ? 'bg-[#2F855A] text-white font-semibold'
+                    : 'text-[#4A5568] hover:bg-[#F4F1EA]'
                 }`}
                 onClick={() => setIsOpen(false)}
               >

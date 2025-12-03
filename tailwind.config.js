@@ -7,23 +7,40 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        greenPrimary: '#1D5C3E',
-        greenSecondary: '#2D7A52',
-        greenAccent: '#68A973',
-        greenLight: '#A8D5A8',
-        greenDark: '#0F3D28',
-        cream: '#FFF8F0',
-        warmGray: '#4A4A4A',
+        parchment: {
+          DEFAULT: '#F9F8F2',
+          dark: '#F4F1EA',
+        },
+        charcoal: '#1A202C',
+        'forest-green': {
+          DEFAULT: '#2F855A',
+          dark: '#276749',
+          light: '#48BB78',
+        },
+        'deep-teal': {
+          DEFAULT: '#2C5282',
+          dark: '#2A4365',
+        },
+        muted: '#4A5568',
       },
       fontFamily: {
-        serif: ['Georgia', 'Times New Roman', 'serif'],
-        sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
+      borderRadius: {
+        'avian': '1rem',
       },
       boxShadow: {
-        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
-        'card-hover': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+        'avian': '0 4px 20px rgba(0, 0, 0, 0.08)',
+        'avian-lg': '0 10px 40px rgba(0, 0, 0, 0.12)',
       },
     },
   },
   plugins: [],
+  safelist: [
+    'text-charcoal',
+    'text-muted',
+    'bg-parchment',
+    'bg-parchment-dark',
+  ],
 }

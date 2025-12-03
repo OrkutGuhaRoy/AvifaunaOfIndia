@@ -9,51 +9,65 @@ interface BirdCardProps {
 export default function BirdCard({ bird }: BirdCardProps) {
   return (
     <Link href={`/birds/${bird.id}`}>
-      <div className="bg-white rounded-lg shadow-card hover:shadow-card-hover transition-all duration-300 overflow-hidden group cursor-pointer transform hover:scale-105">
-        <div className="relative h-48 bg-gradient-to-br from-greenLight/30 to-greenAccent/20 overflow-hidden">
+      <div className="card-avian overflow-hidden group cursor-pointer transform hover:scale-[1.02] transition-all duration-300">
+        <div className="relative h-64 bg-gradient-to-br from-[#2F855A]/10 to-[#2C5282]/10 overflow-hidden">
           {bird.thumbnail ? (
             <Image
               src={bird.thumbnail}
               alt={bird.name}
               fill
-              className="object-cover group-hover:scale-110 transition-transform duration-300"
+              className="object-cover group-hover:scale-110 transition-transform duration-500"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
           ) : (
-            <div className="w-full h-full flex items-center justify-center text-6xl">
+            <div className="w-full h-full flex items-center justify-center text-8xl">
               🦜
             </div>
           )}
           
           {/* Conservation Status Badge */}
           {bird.conservationStatus && (
-            <div className="absolute top-2 right-2 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full text-xs font-semibold">
+            <div className="absolute top-3 right-3">
               {bird.conservationStatus === 'Critically Endangered' && (
-                <span className="text-red-600">🔴 Critically Endangered</span>
+                <span className="badge-status bg-red-600 text-white shadow-lg">
+                  🔴 Critically Endangered
+                </span>
               )}
               {bird.conservationStatus === 'Vulnerable' && (
-                <span className="text-orange-600">🟠 Vulnerable</span>
+                <span className="badge-status bg-orange-500 text-white shadow-lg">
+                  🟠 Vulnerable
+                </span>
               )}
               {bird.conservationStatus === 'Least Concern' && (
-                <span className="text-green-600">🟢 LC</span>
+                <span className="badge-status bg-green-600 text-white shadow-lg">
+                  🟢 LC
+                </span>
               )}
             </div>
           )}
+
+          {/* Hover Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <div className="text-white">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-sm font-semibold">
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+                View in 3D
+              </div>
+            </div>
+          </div>
         </div>
         
         <div className="p-6">
-          <h3 className="text-xl font-serif font-bold text-greenPrimary mb-2 group-hover:text-greenSecondary transition-colors">
+          <h3 className="text-xl font-serif font-bold text-charcoal mb-2 group-hover:text-[#2F855A] transition-colors">
             {bird.name}
           </h3>
-          <p className="text-sm italic text-gray-600 mb-3">{bird.scientificName}</p>
-          <p className="text-warmGray text-sm line-clamp-3 leading-relaxed">{bird.shortDescription}</p>
-          
-          <div className="mt-4 inline-flex items-center text-greenPrimary font-semibold text-sm group-hover:underline">
-            <span>View 3D Model</span>
-            <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-            </svg>
-          </div>
+          <p className="text-sm italic text-muted mb-3">{bird.scientificName}</p>
+          <p className="text-charcoal text-sm line-clamp-2 leading-relaxed">
+            {bird.shortDescription}
+          </p>
         </div>
       </div>
     </Link>

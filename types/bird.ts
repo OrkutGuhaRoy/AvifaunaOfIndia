@@ -8,4 +8,5 @@ export interface Bird {
   description: string;
   modelPath: string;
   thumbnail: string | null;
+  audioPath?: string;
 }

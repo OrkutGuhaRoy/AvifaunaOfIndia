@@ -4,9 +4,21 @@ This directory contains GLB format 3D models for the Bird Atlas.
 
 ## Current Models
 
-List your actual GLB files here. For example:
-- `bird-sparrow.glb` - House Sparrow model
-- `bird-parrot.glb` - Rose-ringed Parakeet model
+The following GLB files are currently available:
+
+1. `Accipiter gentilis.glb` - Northern Goshawk
+2. `Anous stolidus.glb` - Brown Noddy
+3. `Asian_Koel_(Eudynamys_scolopaceus)_Male_.glb` - Asian Koel (Male)
+4. `Chalcophaps indica.glb` - Emerald Dove
+5. `Columbina_talpacoti.glb` - Ruddy Ground Dove
+6. `Common_Hill_Myna_(Gracula_religiosa).glb` - Common Hill Myna
+7. `Ducula aenea.glb` - Green Imperial Pigeon
+8. `Flame-throated_Bulbul.glb` - Flame-throated Bulbul
+9. `Francolinus_francolinus.glb` - Black Francolin
+10. `Great_hornbill.glb` - Great Hornbill
+11. `Great_Indian_Bustard.glb` - Great Indian Bustard
+
+**Total Models:** 11 species
 
 ## Model Requirements
 
