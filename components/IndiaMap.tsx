@@ -66,46 +66,51 @@ const birdLocations: BirdLocation[] = [
 
 export default function IndiaMap() {
   const [isMounted, setIsMounted] = useState(false);
-  const [birdIcons, setBirdIcons] = useState<any>({});
+  const [birdIcons, setBirdIcons] = useState<Record<string, any>>({});
+  const [isReady, setIsReady] = useState(false);
 
   useEffect(() => {
     setIsMounted(true);
     
-    // Create custom icons after component mounts
     const loadIcons = async () => {
-      const L = (await import('leaflet')).default;
-      
-      const icons: any = {};
-      birdLocations.forEach((location) => {
-        icons[location.state] = L.divIcon({
-          className: 'custom-bird-marker',
-          html: `
-            <div style="
-              width: 40px;
-              height: 40px;
-              border-radius: 50%;
-              background: white;
-              border: 3px solid #2F855A;
-              box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              font-size: 24px;
-            ">🦜</div>
-          `,
-          iconSize: [40, 40],
-          iconAnchor: [20, 40],
-          popupAnchor: [0, -40],
+      try {
+        const L = (await import('leaflet')).default;
+        
+        const icons: Record<string, any> = {};
+        birdLocations.forEach((location) => {
+          icons[location.state] = L.divIcon({
+            className: 'custom-bird-marker',
+            html: `
+              <div style="
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background: white;
+                border: 3px solid #2F855A;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 24px;
+              ">🦜</div>
+            `,
+            iconSize: [40, 40],
+            iconAnchor: [20, 40],
+            popupAnchor: [0, -40],
+          });
         });
-      });
-      
-      setBirdIcons(icons);
+        
+        setBirdIcons(icons);
+        setIsReady(true);
+      } catch (error) {
+        console.error('Error loading icons:', error);
+      }
     };
     
     loadIcons();
   }, []);
 
-  if (!isMounted) {
+  if (!isMounted || !isReady) {
     return (
       <div className="w-full h-[500px] bg-white rounded-2xl shadow-avian-lg flex items-center justify-center">
         <div className="text-center">
@@ -140,42 +145,47 @@ export default function IndiaMap() {
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           />
           
-          {birdLocations.map((location, index) => (
-            <Marker 
-              key={index} 
-              position={location.position}
-              icon={birdIcons[location.state]}
-            >
-              <Popup>
-                <div className="p-3 min-w-[220px]">
-                  <div className="mb-3">
-                    <h3 className="font-serif font-bold text-base mb-1" style={{ color: '#1A202C' }}>
-                      {location.state}
-                    </h3>
-                    <span className={`inline-block px-2 py-1 rounded-full text-xs text-white ${getStatusColor(location.bird.status)}`}>
-                      {location.bird.status}
-                    </span>
+          {birdLocations.map((location, index) => {
+            const icon = birdIcons[location.state];
+            if (!icon) return null;
+            
+            return (
+              <Marker 
+                key={index} 
+                position={location.position}
+                icon={icon}
+              >
+                <Popup>
+                  <div className="p-3 min-w-[220px]">
+                    <div className="mb-3">
+                      <h3 className="font-serif font-bold text-base mb-1" style={{ color: '#1A202C' }}>
+                        {location.state}
+                      </h3>
+                      <span className={`inline-block px-2 py-1 rounded-full text-xs text-white ${getStatusColor(location.bird.status)}`}>
+                        {location.bird.status}
+                      </span>
+                    </div>
+                    
+                    <div className="mb-3">
+                      <h4 className="font-semibold text-sm" style={{ color: '#1A202C' }}>
+                        {location.bird.name}
+                      </h4>
+                      <p className="text-xs italic" style={{ color: '#6B7280' }}>
+                        {location.bird.scientificName}
+                      </p>
+                    </div>
+                    
+                    <Link
+                      href={`/birds/${location.bird.id}`}
+                      className="block text-sm px-3 py-2 bg-[#2F855A] text-white rounded-lg hover:bg-[#276749] transition-colors text-center font-medium"
+                    >
+                      View Details →
+                    </Link>
                   </div>
-                  
-                  <div className="mb-3">
-                    <h4 className="font-semibold text-sm" style={{ color: '#1A202C' }}>
-                      {location.bird.name}
-                    </h4>
-                    <p className="text-xs italic" style={{ color: '#6B7280' }}>
-                      {location.bird.scientificName}
-                    </p>
-                  </div>
-                  
-                  <Link
-                    href={`/birds/${location.bird.id}`}
-                    className="block text-sm px-3 py-2 bg-[#2F855A] text-white rounded-lg hover:bg-[#276749] transition-colors text-center font-medium"
-                  >
-                    View Details →
-                  </Link>
-                </div>
-              </Popup>
-            </Marker>
-          ))}
+                </Popup>
+              </Marker>
+            );
+          })}
         </MapContainer>
       </div>
 
